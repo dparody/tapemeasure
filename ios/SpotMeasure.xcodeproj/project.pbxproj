@@ -1,0 +1,131 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        110000000000000000000001 = {isa = PBXBuildFile; fileRef = 120000000000000000000001; };
+        110000000000000000000002 = {isa = PBXBuildFile; fileRef = 120000000000000000000002; };
+        110000000000000000000003 = {isa = PBXBuildFile; fileRef = 120000000000000000000005; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        120000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+        120000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MeasureViewController.m; sourceTree = "<group>"; };
+        120000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MeasureViewController.h; sourceTree = "<group>"; };
+        120000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        120000000000000000000005 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        120000000000000000000006 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpotMeasure.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        130000000000000000000001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        140000000000000000000001 = {isa = PBXGroup; children = (140000000000000000000002, 120000000000000000000007, 140000000000000000000003); sourceTree = "<group>"; };
+        140000000000000000000002 = {isa = PBXGroup; children = (
+            120000000000000000000001,
+            120000000000000000000002,
+            120000000000000000000003,
+            120000000000000000000004,
+            120000000000000000000005,
+        ); path = SpotMeasure; sourceTree = "<group>"; };
+        140000000000000000000003 = {isa = PBXGroup; children = (120000000000000000000006); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        150000000000000000000001 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = 190000000000000000000002;
+            buildPhases = (160000000000000000000001, 130000000000000000000001, 170000000000000000000001);
+            buildRules = ();
+            dependencies = ();
+            name = SpotMeasure;
+            productName = SpotMeasure;
+            productReference = 120000000000000000000006;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        100000000000000000000001 = {
+            isa = PBXProject;
+            attributes = {
+                LastUpgradeCheck = 1630;
+                TargetAttributes = {150000000000000000000001 = {CreatedOnToolsVersion = 16.3; }; };
+            };
+            buildConfigurationList = 190000000000000000000001;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = 140000000000000000000001;
+            productRefGroup = 140000000000000000000003;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (150000000000000000000001);
+        };
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+        160000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647;
+            files = (110000000000000000000001, 110000000000000000000002); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+        170000000000000000000001 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647;
+            files = (110000000000000000000003); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        180000000000000000000001 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                GCC_OPTIMIZATION_LEVEL = 0;
+                IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+                SDKROOT = iphoneos;
+            };
+            name = Debug;
+        };
+        180000000000000000000002 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                GCC_OPTIMIZATION_LEVEL = 2;
+                IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+                SDKROOT = iphoneos;
+            };
+            name = Release;
+        };
+        180000000000000000000003 = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReference = 120000000000000000000007;
+            buildSettings = {};
+            name = Debug;
+        };
+        180000000000000000000004 = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReference = 120000000000000000000007;
+            buildSettings = {};
+            name = Release;
+        };
+        120000000000000000000007 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Build.xcconfig; sourceTree = "<group>"; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        190000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (
+            180000000000000000000001, 180000000000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        190000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (
+            180000000000000000000003, 180000000000000000000004); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+    };
+    rootObject = 100000000000000000000001;
+}

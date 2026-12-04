@@ -1,0 +1,28 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28"/>
+    <uses-feature android:name="android.hardware.camera.ar" android:required="true"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <queries>
+        <package android:name="com.google.ar.core"/>
+        <package android:name="com.android.vending"/>
+        <intent><action android:name="com.google.android.play.core.install.BIND_INSTALL_SERVICE"/></intent>
+    </queries>
+    <application android:label="Spot Measure" android:theme="@android:style/Theme.Material.NoActionBar" android:allowBackup="false">
+        <meta-data android:name="com.google.ar.core" android:value="required"/>
+        <meta-data android:name="com.google.ar.core.min_apk_version" android:value="250210000"/>
+        <activity android:name="com.google.ar.core.InstallActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop"
+            android:theme="@android:style/Theme.Material.Light.Dialog.Alert"/>
+        <provider android:name=".SharedCaptureProvider"
+            android:authorities="app.spotmeasure.android.captures"
+            android:exported="false" android:grantUriPermissions="true"/>
+        <activity android:name=".MeasureActivity" android:screenOrientation="portrait" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

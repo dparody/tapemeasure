@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'app.spotmeasure.android'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'app.spotmeasure.android'
+        minSdk 24
+        targetSdk 34
+        versionCode 6
+        versionName '0.6'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'com.google.ar:core:1.48.0'
+}

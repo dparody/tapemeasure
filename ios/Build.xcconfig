@@ -1,0 +1,9 @@
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+CODE_SIGN_STYLE = Automatic
+GENERATE_INFOPLIST_FILE = NO
+INFOPLIST_FILE = SpotMeasure/Info.plist
+PRODUCT_BUNDLE_IDENTIFIER = app.spotmeasure.ios
+PRODUCT_NAME = SpotMeasure
+SUPPORTED_PLATFORMS = iphoneos iphonesimulator
+TARGETED_DEVICE_FAMILY = 1
+OTHER_LDFLAGS = $(inherited) -framework UIKit -framework Foundation -framework ARKit -framework AVFoundation -framework Photos -framework SceneKit -framework QuartzCore -framework CoreGraphics
